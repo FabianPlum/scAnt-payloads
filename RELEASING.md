@@ -320,7 +320,9 @@ built on a Mac:
 
 Published tags so far: `v1.0.1-macos-arm64`, `v1.0.1-linux-x86_64`; installers `installer-unix-v1.0.1` (app tree
 `2e11ceb`: 1.0.0 plus the start without PySpin on macOS and Linux; the macOS `.pkg` added to that release later); `v1.0.2-macos-arm64`, `v1.0.2-linux-x86_64` and
-`installer-unix-v1.0.2` (known-pose SfM, #38; payload files unchanged from 1.0.1).
+`installer-unix-v1.0.2` (known-pose SfM, #38; payload files unchanged from 1.0.1); `v1.0.3-macos-arm64`, `v1.0.3-linux-x86_64` and `installer-unix-v1.0.3` (the hardware camera trigger
+with SKR firmware 2.3.0, the Fast Scan photosensitivity warning, hold frames, rig_stack focus maps; payload files
+unchanged from 1.0.1).
 
 ## Rollback
 
